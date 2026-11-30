@@ -2,7 +2,7 @@ name: MPI lab checks
 on: [push, pull_request]
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       OMPI_MCA_rmaps_base_oversubscribe: "1"
       OPENBLAS_NUM_THREADS: "1"
